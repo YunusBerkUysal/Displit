@@ -5,19 +5,15 @@
 <br />
 
 <p align="center">
-  <a href="https://github.com/YunusBerkUysal/Displit/releases/latest/download/Displit-Windows-Setup.exe">
-    <img src="https://img.shields.io/badge/Windows%2010%20%2F%2011%20%C4%B0ndir-2.2%20MB%20Setup-F05A28?style=for-the-badge&logo=windows11&logoColor=F3F2EE" alt="Windows için Displit İndir" height="44" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/YunusBerkUysal/Displit/releases/latest/download/Displit-macOS-Universal.dmg">
-    <img src="https://img.shields.io/badge/macOS%20%C4%B0ndir-Apple%20Silicon%20%26%20Intel-242429?style=for-the-badge&logo=apple&logoColor=F3F2EE" alt="macOS için Displit İndir" height="44" />
-  </a>
+  <a href="https://github.com/YunusBerkUysal/Displit/releases/latest/download/Displit-Windows-Setup.exe"><img src="https://img.shields.io/badge/Windows%2010%20%2F%2011%20%C4%B0ndir-2.2%20MB%20Setup-F05A28?style=for-the-badge" alt="Windows için Displit İndir" height="44" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/YunusBerkUysal/Displit/releases/latest/download/Displit-macOS-Universal.dmg"><img src="https://img.shields.io/badge/macOS%20%C4%B0ndir-Apple%20Silicon%20%26%20Intel-242429?style=for-the-badge&logo=apple&logoColor=F3F2EE" alt="macOS için Displit İndir" height="44" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/YunusBerkUysal/Displit/releases/latest">Tüm Sürümler & Değişiklik Notları</a>
-  &nbsp;·&nbsp;
-  <sub>Ücretsiz · Reklamsız · Kayıt Gerektirmez · <b>yuVem</b></sub>
+  <sub>Ücretsiz &nbsp;·&nbsp; Reklamsız &nbsp;·&nbsp; Kayıt Gerektirmez</sub>
+  <br />
+  <a href="https://github.com/YunusBerkUysal/Displit/releases/latest"><sub>Tüm Sürümler & Değişiklik Notları →</sub></a>
 </p>
 
 ---
